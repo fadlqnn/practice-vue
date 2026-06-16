@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-gray-50 py-10 px-4 sm:px-6 lg:px-12 font-sans">
+  <div class="font-sans">
     <!-- Loading -->
     <div v-if="loading" class="flex flex-col justify-center items-center py-32 space-y-4">
       <div class="animate-spin rounded-full h-12 w-12 border-4 border-indigo-200 border-t-indigo-600"></div>
