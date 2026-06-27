@@ -1,5 +1,5 @@
 <template>
-  <div class="font-sans">
+  <div>
     <div class="max-w-xl mx-auto">
       <!-- Tombol Kembali -->
       <button @click="$router.back()" class="flex items-center gap-2 text-sm text-gray-500 hover:text-indigo-600 transition mb-8 group">
